@@ -1,0 +1,8 @@
+name: PA1_tensorflow
+channels:
+  - conda-forge
+dependencies:
+  - python>=3
+  - tensorflow==2.15.0
+  - laspy
+  - matplotlib
