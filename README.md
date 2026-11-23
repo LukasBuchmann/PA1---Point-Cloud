@@ -40,7 +40,7 @@ To run this project on the ZHAW HPC cluster, the following setup is required:
 - `gcc/9.4.0-pe5.34`
 - `lsfm-init-miniconda/1.0.0`
 
-A slurm script that can be used to set up the environment on the HPC can be found here. [environment/tensor_flow_env.sh](https://github.zhaw.ch/duerieti/PA1---Point-Cloud/blob/main/environment/tensor_flow_env.sh)
+A slurm script that can be used to set up the environment on the HPC can be found here. [environment/tensor_flow_env.sh](https://github.com/LukasBuchmann/PA1---Point-Cloud/blob/main/environment/tensor_flow_env.sh)
 
 
 ## Setup Instructions
@@ -48,7 +48,7 @@ A slurm script that can be used to set up the environment on the HPC can be foun
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.zhaw.ch/duerieti/PA1---Point-Cloud
+git clone https://github.com/LukasBuchmann/PA1---Point-Cloud
 cd PA1---Point-Cloud
 ```
 
@@ -63,9 +63,9 @@ conda activate PA1_tensorflow
 ### 2. Generate UAV Forest Plots
 Use the repository [UAV_Forest_Stand_Generator](https://github.zhaw.ch/duerieti/UAV_Forest_Stand_Generator) to generate realistic forest plots.
 
-Store the generated plots in the [GENERATED_PLOTS/](https://github.zhaw.ch/duerieti/PA1---Point-Cloud/tree/main/GENERATED_PLOTS) directory.
+Store the generated plots in the [GENERATED_PLOTS/](https://github.com/LukasBuchmann/PA1---Point-Cloud/tree/main/GENERATED_PLOTS) directory.
 
-⚠️ Sample plots are already included in the [GENERATED_PLOTS/](https://github.zhaw.ch/duerieti/PA1---Point-Cloud/tree/main/GENERATED_PLOTS) directory for immediate use. (Note that for decent results more plots have to be generated)
+⚠️ Sample plots are already included in the [GENERATED_PLOTS/](https://github.com/LukasBuchmann/PA1---Point-Cloud/tree/main/GENERATED_PLOTS) directory for immediate use. (Note that for decent results more plots have to be generated)
 
 ### 3. Download FOR-Instance Dataset
 Download the FOR-Instance dataset from:
@@ -81,24 +81,24 @@ Run the Jupyter notebook:
 jupyter notebook Experiment_1/point_net_small.ipynb
 ```
 Supporting modules:
-- [Experiment_1/experiment_1_modules/PointNetSmall.py](https://github.zhaw.ch/duerieti/PA1---Point-Cloud/blob/main/Experiment_1/experiment_1_modules/PointNetSmall.py)
-- [Experiment_1/experiment_1_modules/augmentation.py](https://github.zhaw.ch/duerieti/PA1---Point-Cloud/blob/main/Experiment_1/experiment_1_modules/augmentation.py)
-- [Experiment_1/experiment_1_modules/file_loading.py](https://github.zhaw.ch/duerieti/PA1---Point-Cloud/blob/main/Experiment_1/experiment_1_modules/file_loading.py)
-- [Experiment_1/experiment_1_modules/processing.py](https://github.zhaw.ch/duerieti/PA1---Point-Cloud/blob/main/Experiment_1/experiment_1_modules/processing.py)
+- [Experiment_1/experiment_1_modules/PointNetSmall.py](https://github.com/LukasBuchmann/PA1---Point-Cloud/blob/main/Experiment_1/experiment_1_modules/PointNetSmall.py)
+- [Experiment_1/experiment_1_modules/augmentation.py](https://github.com/LukasBuchmann/PA1---Point-Cloud/blob/main/Experiment_1/experiment_1_modules/augmentation.py)
+- [Experiment_1/experiment_1_modules/file_loading.py](https://github.com/LukasBuchmann/PA1---Point-Cloud/blob/main/Experiment_1/experiment_1_modules/file_loading.py)
+- [Experiment_1/experiment_1_modules/processing.py](https://github.com/LukasBuchmann/PA1---Point-Cloud/blob/main/Experiment_1/experiment_1_modules/processing.py)
 
 Output directory:
-[Experiment_1/output/](https://github.zhaw.ch/duerieti/PA1---Point-Cloud/tree/main/Experiment_1/output)
+[Experiment_1/output/](https://github.com/LukasBuchmann/PA1---Point-Cloud/tree/main/Experiment_1/output)
 
 ### Experiment 2 – Pretrain & Fine-tune
 Run the complete pipeline with:
 ```bash
 python Experiment_2/pretrain_and_finetune.py
 ```
-For running on the HPC a slurm script [`train_model_gpu.sh`](https://github.zhaw.ch/duerieti/PA1---Point-Cloud/blob/main/Experiment_2/train_model_gpu.sh) is provided.
+For running on the HPC a slurm script [`train_model_gpu.sh`](https://github.com/LukasBuchmann/PA1---Point-Cloud/blob/main/Experiment_2/train_model_gpu.sh) is provided.
 
 Output directories:
-- Pretrained: [Experiment_2/output_pretrained/](https://github.zhaw.ch/duerieti/PA1---Point-Cloud/tree/main/Experiment_2/output_pretrained)
-- Fine-tuned: [Experiment_2/output_fine_tune/](https://github.zhaw.ch/duerieti/PA1---Point-Cloud/tree/main/Experiment_2/output_fine_tune)
+- Pretrained: [Experiment_2/output_pretrained/](https://github.com/LukasBuchmann/PA1---Point-Cloud/tree/main/Experiment_2/output_pretrained)
+- Fine-tuned: [Experiment_2/output_fine_tune/](https://github.com/LukasBuchmann/PA1---Point-Cloud/tree/main/Experiment_2/output_fine_tune)
 
 ## Code organisation
 Code for processing, augmentation, visualization and the model architectures can be found in the package `model_training`.
